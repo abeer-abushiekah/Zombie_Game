@@ -1,0 +1,133 @@
+FIND|1|Al|6
+MATCH|Al Bateen
+MATCH|Al Mushrif
+MATCH|Al Raha Beach
+MATCH|Al Reef
+MATCH|Al Reem Island
+MATCH|Al Shamkha
+FIND|1|Khalifa|2
+MATCH|Khalifa City
+MATCH|Khalifa University Shelter
+EVACUATE|2|2001|Mussafah|Zayed Sports City Shelter|12
+PATH|Mussafah|Zayed Sports City Shelter
+EVACUATE|2|2002|Mussafah|Zayed Sports City Shelter|12
+PATH|Mussafah|Zayed Sports City Shelter
+EVACUATE|3|2003|Mussafah|Zayed Sports City Shelter|12
+PATH|Mussafah|Zayed Sports City Shelter
+EVACUATE|4|2004|Mohammed Bin Zayed City|ADU Campus Shelter|10
+PATH|Mohammed Bin Zayed City|ADU Campus Shelter
+OUTBREAK|10|Mussafah
+LOST|10|2022|Mussafah
+FORECAST|12|32
+WARN|24|Mohammed Bin Zayed City
+EVACUATE|13|2005|Mohammed Bin Zayed City|ADU Campus Shelter|10
+PATH|Mohammed Bin Zayed City|ADU Campus Shelter
+ARRIVE|14|2001|Zayed Sports City Shelter
+ARRIVE|14|2002|Zayed Sports City Shelter
+ARRIVE|14|2004|ADU Campus Shelter
+BLOCKADE|15|Mohammed Bin Zayed City|Shakhbout City
+ARRIVE|15|2003|Zayed Sports City Shelter
+EVACUATE|16|2016|Corniche|Zayed Sports City Shelter|14
+PATH|Corniche|Al Mushrif|Zayed Sports City Shelter
+EVACUATE|17|2019|Al Mushrif|Khalifa University Shelter|7
+PATH|Al Mushrif|Khalifa University Shelter
+EVACUATE|17|2020|Al Mushrif|Khalifa University Shelter|7
+PATH|Al Mushrif|Khalifa University Shelter
+EVACUATE|18|2018|Al Bateen|Khalifa University Shelter|15
+PATH|Al Bateen|Al Mushrif|Khalifa University Shelter
+EVACUATE|20|2015|Al Reem Island|Etihad Arena Shelter|32
+PATH|Al Reem Island|Saadiyat Island|Yas Island|Etihad Arena Shelter
+ROUTE|22|Corniche|Yas Island|36
+PATH|Corniche|Al Reem Island|Saadiyat Island|Yas Island
+ARRIVE|23|2005|ADU Campus Shelter
+INFECT|24|Mohammed Bin Zayed City|Mussafah
+ARRIVE|24|2019|Khalifa University Shelter
+ARRIVE|24|2020|Khalifa University Shelter
+NO_ROUTE|25|Mussafah|Corniche
+EVACUATE|26|2007|Khalifa City|ADU Campus Shelter|5
+PATH|Khalifa City|ADU Campus Shelter
+EVACUATE|26|2008|Khalifa City|Etihad Arena Shelter|22
+PATH|Khalifa City|Al Raha Beach|Yas Island|Etihad Arena Shelter
+EVACUATE|27|2021|Khalifa City|Etihad Arena Shelter|22
+PATH|Khalifa City|Al Raha Beach|Yas Island|Etihad Arena Shelter
+NO_SHELTER|28|2012
+INVALID|30|EVACUATE|UNKNOWN_SURVIVOR
+INVALID|30|EVACUATE|NOT_WAITING
+ARRIVE|30|2016|Zayed Sports City Shelter
+INVALID|31|BLOCKADE|NO_SUCH_ROAD
+INVALID|31|BLOCKADE|UNKNOWN_LOCATION
+ARRIVE|31|2007|ADU Campus Shelter
+INVALID|32|OUTBREAK|NOT_A_DISTRICT
+ARRIVE|33|2018|Khalifa University Shelter
+OUTBREAK|35|Saadiyat Island
+LOST|35|2017|Saadiyat Island
+FORECAST|40|70
+WARN|53|Al Reem Island
+ON_ROAD|45|20|40|9
+TRAVELLING|2005
+TRAVELLING|2016
+TRAVELLING|2019
+TRAVELLING|2020
+TRAVELLING|2018
+TRAVELLING|2015
+TRAVELLING|2007
+TRAVELLING|2008
+TRAVELLING|2021
+ARRIVE|48|2008|Etihad Arena Shelter
+ARRIVE|49|2021|Etihad Arena Shelter
+ARRIVE|52|2015|Etihad Arena Shelter
+INFECT|53|Al Reem Island|Saadiyat Island
+FIND|60|Zayed|1
+MATCH|Zayed Sports City Shelter
+FIND|60|Abu|0
+INFECT|65|Corniche|Al Reem Island
+INFECT|77|Yas Island|Saadiyat Island
+LOST|77|2013|Yas Island
+INFECT|77|Al Bateen|Corniche
+INFECT|83|Al Mushrif|Corniche
+INFECT|95|Al Raha Beach|Yas Island
+LOST|95|2012|Al Raha Beach
+INFECT|97|Al Reef|Yas Island
+LOST|97|2014|Al Reef
+INFECT|111|Masdar City|Al Raha Beach
+LOST|111|2009|Masdar City
+INFECT|117|Khalifa City|Al Raha Beach
+RADIO_GROUPS|120|12
+GROUP|1|Saadiyat Island|Al Reem Island|Corniche
+GROUP|2|Al Bateen
+GROUP|3|Al Mushrif
+GROUP|4|Zayed Sports City Shelter
+GROUP|5|Khalifa University Shelter
+GROUP|6|Mohammed Bin Zayed City|Mussafah
+GROUP|7|ADU Campus Shelter
+GROUP|8|Al Raha Beach|Yas Island|Masdar City|Khalifa City
+GROUP|9|Etihad Arena Shelter
+GROUP|10|Al Reef
+GROUP|11|Shakhbout City
+GROUP|12|Al Shamkha
+UNSUPPORTED|121|CURE
+INFECT|137|Shakhbout City|Khalifa City
+LOST|137|2006|Shakhbout City
+INFECT|151|Al Shamkha|Khalifa City
+LOST|151|2010|Al Shamkha
+LOST|151|2011|Al Shamkha
+END|159
+SUMMARY|13|0|9
+RANK_SHELTER|1|Zayed Sports City Shelter|4|4
+RANK_SHELTER|2|ADU Campus Shelter|3|3
+RANK_SHELTER|3|Etihad Arena Shelter|3|3
+RANK_SHELTER|4|Khalifa University Shelter|3|3
+RANK_DISTRICT|1|Mussafah|10
+RANK_DISTRICT|2|Mohammed Bin Zayed City|24
+RANK_DISTRICT|3|Saadiyat Island|35
+RANK_DISTRICT|4|Al Reem Island|53
+RANK_DISTRICT|5|Corniche|65
+RANK_DISTRICT|6|Al Bateen|77
+RANK_DISTRICT|7|Yas Island|77
+RANK_DISTRICT|8|Al Mushrif|83
+RANK_DISTRICT|9|Al Raha Beach|95
+RANK_DISTRICT|10|Al Reef|97
+RANK_DISTRICT|11|Masdar City|111
+RANK_DISTRICT|12|Khalifa City|117
+RANK_DISTRICT|13|Shakhbout City|137
+RANK_DISTRICT|14|Al Shamkha|151

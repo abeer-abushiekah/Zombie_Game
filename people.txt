@@ -1,0 +1,22 @@
+SURVIVOR|2001|Ahmed Al Mansoori|Mussafah|3|41
+SURVIVOR|2002|Fatima Al Hammadi|Mussafah|5|67
+SURVIVOR|2003|Rahul Menon|Mussafah|2|29
+SURVIVOR|2004|Omar Al Ketbi|Mohammed Bin Zayed City|4|52
+SURVIVOR|2005|Aisha Al Shamsi|Mohammed Bin Zayed City|5|9
+SURVIVOR|2006|Joseph Mathew|Shakhbout City|2|35
+SURVIVOR|2007|Mariam Al Zaabi|Khalifa City|3|22
+SURVIVOR|2008|Khalid Al Nuaimi|Khalifa City|4|58
+SURVIVOR|2009|Sara Al Mazrouei|Masdar City|1|31
+SURVIVOR|2010|Hamdan Al Dhaheri|Al Shamkha|3|44
+SURVIVOR|2011|Noura Al Kaabi|Al Shamkha|5|76
+SURVIVOR|2012|Yousef Al Hosani|Al Raha Beach|2|27
+SURVIVOR|2013|Layla Haddad|Yas Island|3|33
+SURVIVOR|2014|Saeed Al Marri|Al Reef|4|61
+SURVIVOR|2015|Hessa Al Suwaidi|Al Reem Island|2|24
+SURVIVOR|2016|Ali Hassan|Corniche|3|47
+SURVIVOR|2017|Maitha Al Falasi|Saadiyat Island|1|19
+SURVIVOR|2018|Rashid Al Blooshi|Al Bateen|4|70
+SURVIVOR|2019|Priya Nair|Al Mushrif|2|38
+SURVIVOR|2020|Abdullah Al Qubaisi|Al Mushrif|5|83
+SURVIVOR|2021|Reem Al Ali|Khalifa City|3|14
+SURVIVOR|2022|Tariq Saleh|Mussafah|2|50

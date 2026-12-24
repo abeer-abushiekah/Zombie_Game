@@ -1,0 +1,55 @@
+LOCATION|Corniche|COR|DISTRICT|0|20|0
+LOCATION|Al Bateen|BTN|DISTRICT|-2|16|0
+LOCATION|Al Reem Island|REM|DISTRICT|4|22|0
+LOCATION|Saadiyat Island|SDT|DISTRICT|6|28|0
+LOCATION|Al Mushrif|MSH|DISTRICT|3|14|0
+LOCATION|Zayed Sports City Shelter|ZSC|SHELTER|5|11|4
+LOCATION|Khalifa University Shelter|KUS|SHELTER|8|13|3
+LOCATION|Mussafah|MSF|DISTRICT|12|6|0
+LOCATION|Mohammed Bin Zayed City|MBZ|DISTRICT|17|6|0
+LOCATION|ADU Campus Shelter|ADU|SHELTER|17|13|3
+LOCATION|Khalifa City|KHC|DISTRICT|20|14|0
+LOCATION|Masdar City|MSD|DISTRICT|22|17|0
+LOCATION|Al Raha Beach|RHB|DISTRICT|19|22|0
+LOCATION|Yas Island|YAS|DISTRICT|22|28|0
+LOCATION|Etihad Arena Shelter|ETA|SHELTER|23|27|3
+LOCATION|Al Reef|REF|DISTRICT|26|22|0
+LOCATION|Shakhbout City|SKB|DISTRICT|24|8|0
+LOCATION|Al Shamkha|SHM|DISTRICT|32|10|0
+ROAD|Corniche|Al Bateen|6|70
+ROAD|Corniche|Al Reem Island|6|80
+ROAD|Al Reem Island|Saadiyat Island|9|60
+ROAD|Corniche|Al Mushrif|9|90
+ROAD|Al Bateen|Al Mushrif|8|50
+ROAD|Al Mushrif|Zayed Sports City Shelter|5|100
+ROAD|Al Mushrif|Khalifa University Shelter|7|60
+ROAD|Zayed Sports City Shelter|Khalifa University Shelter|5|50
+ROAD|Zayed Sports City Shelter|Mussafah|12|120
+ROAD|Zayed Sports City Shelter|ADU Campus Shelter|16|110
+ROAD|Khalifa University Shelter|Al Raha Beach|19|80
+ROAD|Saadiyat Island|Yas Island|21|90
+ROAD|Yas Island|Etihad Arena Shelter|2|70
+ROAD|Yas Island|Al Raha Beach|9|100
+ROAD|Yas Island|Al Reef|10|60
+ROAD|Al Raha Beach|Al Reef|10|70
+ROAD|Al Raha Beach|Khalifa City|11|90
+ROAD|Khalifa City|ADU Campus Shelter|5|60
+ROAD|Khalifa City|Masdar City|5|80
+ROAD|Masdar City|Al Raha Beach|8|70
+ROAD|Khalifa City|Shakhbout City|10|90
+ROAD|ADU Campus Shelter|Mohammed Bin Zayed City|10|80
+ROAD|Mussafah|Mohammed Bin Zayed City|7|110
+ROAD|Mohammed Bin Zayed City|Shakhbout City|10|80
+ROAD|Shakhbout City|Al Shamkha|11|60
+ROAD|Khalifa City|Al Shamkha|17|90
+RADIO|Corniche|Al Reem Island
+RADIO|Al Reem Island|Saadiyat Island
+RADIO|Saadiyat Island|Corniche
+RADIO|Yas Island|Al Raha Beach
+RADIO|Al Raha Beach|Khalifa City
+RADIO|Khalifa City|Masdar City
+RADIO|Masdar City|Yas Island
+RADIO|Khalifa City|ADU Campus Shelter
+RADIO|ADU Campus Shelter|Mohammed Bin Zayed City
+RADIO|Mussafah|Mohammed Bin Zayed City
+RADIO|Mohammed Bin Zayed City|Mussafah
