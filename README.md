@@ -48,7 +48,7 @@ Java · NetBeans (Ant)
 Prerequisites: a Java Development Kit (JDK)
 
 ```
-git clone https://github.com/melonmuse/Zombie-Outbreak-UAE.git
+git clone https://github.com/abeer-abushiekah/Zombie-Outbreak-UAE.git
 cd Zombie-Outbreak-UAE
 javac -d out src/Assignment_3/*.java
 java -cp out Assignment_3.Main map.txt people.txt events.txt
