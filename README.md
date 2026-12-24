@@ -1,6 +1,6 @@
 # Zombie Outbreak UAE
 
-An event-driven zombie outbreak simulation set in Abu Dhabi, built on hand-written trees, hash maps and graph algorithms.
+**An event-driven zombie outbreak simulation set in Abu Dhabi, built on hand-written trees, hash maps and graph algorithms.**
 
 <img width="1858" height="1018" alt="image" src="https://github.com/user-attachments/assets/e93dfc70-08e2-4d82-8553-f945633dfa1c" />
 
